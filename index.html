@@ -1,289 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Azhari Nurdiansyah | Personal Profile</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #eef1f6;
-            color: #172033;
-            padding: 24px 16px;
-        }
-
-        .container {
-            max-width: 420px;
-            margin: 20px auto;
-            padding: 28px;
-            background: #ffffff;
-            border-radius: 24px;
-            box-shadow: 0 8px 40px rgba(0,0,0,0.06);
-        }
-
-        .profile {
-            text-align: center;
-            margin-bottom: 28px;
-        }
-
-        .photo {
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            object-fit: cover;
-            background: #e2e8f0;
-            border: 4px solid #f1f5f9;
-            margin-bottom: 16px;
-        }
-
-        h1 {
-            font-size: 24px;
-            margin-bottom: 8px;
-        }
-
-        .description {
-            font-size: 14px;
-            color: #64748b;
-            line-height: 1.6;
-        }
-
-        .links {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        .link {
-            display: block;
-            text-decoration: none;
-            text-align: center;
-            padding: 16px;
-            border: 1px solid #e2e8f0;
-            background: #f8fafc;
-            color: #172033;
-            border-radius: 12px;
-            font-weight: bold;
-            transition: 0.2s;
-        }
-
-        .link:hover {
-            background: #e2e8f0;
-            transform: translateY(-2px);
-        }
-
-        .primary {
-            background: #172033;
-            color: white;
-            border: none;
-        }
-
-        .primary:hover {
-            background: #334155;
-        }
-
-        .contact {
-            margin-top: 32px;
-            padding-top: 24px;
-            border-top: 1px solid #e2e8f0;
-        }
-
-        h2 {
-            font-size: 21px;
-            margin-bottom: 8px;
-        }
-
-        form {
-            margin-top: 20px;
-        }
-
-        label {
-            display: block;
-            font-size: 13px;
-            font-weight: bold;
-            margin-bottom: 8px;
-        }
-
-        input, textarea {
-            width: 100%;
-            padding: 13px;
-            margin-bottom: 16px;
-            border: 1px solid #dbe1e9;
-            background: #f8fafc;
-            border-radius: 10px;
-            font-family: inherit;
-            font-size: 16px;
-            color: #172033;
-        }
-
-        input:focus, textarea:focus {
-            outline: 2px solid #94a3b8;
-        }
-
-        textarea {
-            min-height: 110px;
-            resize: vertical;
-        }
-
-        button {
-            width: 100%;
-            padding: 15px;
-            background: #172033;
-            color: #ffffff;
-            border: none;
-            border-radius: 12px;
-            font-size: 15px;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background: #334155;
-        }
-
-        footer {
-            text-align: center;
-            margin-top: 28px;
-            color: #94a3b8;
-            font-size: 12px;
-        }
-
-        @media (max-width: 480px) {
-            .container {
-                margin: 0 auto;
-                padding: 24px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profil ASJ</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:24px 12px;background:#edf2f7;color:#17263b;font:16px/1.6 system-ui,sans-serif}main{max-width:440px;margin:auto;background:#fff;border:1px solid #e0e7ef;border-radius:22px;padding:24px}header{text-align:center}img{width:96px;height:96px;object-fit:cover;border-radius:50%;background:#e2e8f0}h1{font-size:25px;margin:12px 0 4px}h2{font-size:21px;margin:0}p{margin:8px 0;color:#475569}nav{display:grid;gap:10px;margin:24px 0}a.link,button{display:block;text-align:center;text-decoration:none;padding:12px;background:#153d53;color:white;border:0;border-radius:10px;font:inherit;font-weight:600}a.secondary{background:#edf2f7;color:#153d53}section{border-top:1px solid #e2e8f0;padding-top:20px}label{display:block;margin-top:12px;font-weight:600}input,textarea{width:100%;font:inherit;border:1px solid #b9c7d5;border-radius:8px;padding:10px;background:#f8fafc}textarea{min-height:100px;resize:vertical}button{width:100%;margin-top:16px;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}.small{font-size:13px}.captcha{margin-top:16px;overflow-x:auto}#status{min-height:24px;font-weight:600;overflow-wrap:anywhere}footer{text-align:center;margin-top:22px;font-size:12px;color:#475569}@media(max-width:360px){main{padding:16px}}
+</style>
 </head>
-
 <body>
-
-    <main class="container">
-
-        <section class="profile">
-            <img
-                src="foto.jpg"
-                alt="Foto Azhari Nurdiansyah"
-                class="photo"
-            >
-
-            <h1>Azhari Nurdiansyah</h1>
-
-            <p class="description">
-                Welcome to my personal space.
-                <br>Let's connect and collaborate.
-            </p>
-        </section>
-
-        <nav class="links">
-            <a
-                class="link"
-                href="https://www.instagram.com/azhary.mabar/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Instagram - @azhary.mabar
-            </a>
-
-            <a class="link primary" href="#contact">
-                Contact / Join
-            </a>
-        </nav>
-
-        <section class="contact" id="contact">
-
-            <h2>Let's connect.</h2>
-
-            <p class="description">
-                Silakan tinggalkan pesan atau alasan
-                kamu ingin bergabung.
-            </p>
-
-            <form
-                action="https://formsubmit.co/azhary.ag@gmail.com"
-                method="POST"
-            >
-
-                <input
-                    type="hidden"
-                    name="_subject"
-                    value="Pesan Baru - Website Azhari"
-                >
-
-                <input
-                    type="hidden"
-                    name="_autoresponse"
-                    value="Terima kasih telah menghubungi saya. Pesan kamu akan saya balas segera."
-                >
-
-                <input
-                    type="hidden"
-                    name="_template"
-                    value="table"
-                >
-
-                <label for="name">Nama</label>
-
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Nama lengkap"
-                    maxlength="100"
-                    required
-                >
-
-                <label for="email">Email</label>
-
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Email kamu"
-                    required
-                >
-
-                <label for="message">Pesan</label>
-
-                <textarea
-                    id="message"
-                    name="message"
-                    placeholder="Pesan atau alasan bergabung..."
-                    maxlength="2000"
-                    required
-                ></textarea>
-
-                <p class="description" style="margin-bottom:16px">
-                    Nama, email, dan pesan akan dikirim
-                    melalui layanan FormSubmit kepada
-                    pemilik website.
-                </p>
-
-                <button type="submit">
-                    Kirim Pesan
-                </button>
-
-            </form>
-
-        </section>
-
-        <footer>
-            &copy; 2026 Azhari Nurdiansyah
-        </footer>
-
-    </main>
-
+<main>
+<header>
+  <!-- UBAH nama dan link Instagram sesuai profil kamu -->
+  <img src="foto.svg" alt="Avatar Azhari Nurdiansyah">
+  <h1>Azhari Nurdiansyah</h1>
+  <p>Selamat datang di website profil saya.</p>
+</header>
+<nav aria-label="Tautan profil">
+  <a class="link secondary" href="https://www.instagram.com/azhari.mabar/" target="_blank" rel="noopener noreferrer">Instagram</a>
+  <a class="link" href="#contact">Contact / Join</a>
+</nav>
+<section id="contact">
+  <h2>Contact / Join</h2>
+  <p>Hubungi saya atau tuliskan alasan ingin bergabung. Pesan akan dikirim ke <a href="mailto:azhary.ag@gmail.com">azhary.ag@gmail.com</a>.</p>
+  <form id="contact-form" method="post">
+    <input type="hidden" name="to_email" value="azhary.ag@gmail.com">
+    <label for="name">Nama</label>
+    <input id="name" name="name" maxlength="100" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" maxlength="254" required>
+    <label for="message">Pesan</label>
+    <textarea id="message" name="message" maxlength="2000" required></textarea>
+    <p class="small">Nama, email, dan pesan dikirim ke pemilik melalui EmailJS dan Gmail. Gunakan hanya email milik sendiri atau guru yang setuju untuk pengujian.</p>
+    <button id="send" type="submit" disabled>Kirim Pesan</button>
+    <p id="status" role="status" aria-live="polite">Form belum siap.</p>
+  </form>
+</section>
+<footer>Personal Website · Praktik ASJ</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+// UBAH 3 nilai ini dengan data dari dashboard EmailJS.
+const SERVICE_ID = "service_k9a6j5s";
+const TEMPLATE_ID = "template_492vb7d"; // template Contact, bukan Auto-Reply
+const PUBLIC_KEY = "ZQ5O-95gjcpXpiRCK";
+const form = document.getElementById("contact-form");
+const send = document.getElementById("send");
+const status = document.getElementById("status");
+const configured = [SERVICE_ID,TEMPLATE_ID,PUBLIC_KEY].every(v => v && !v.startsWith("ISI_"));
+if (configured && window.emailjs) {
+  emailjs.init({publicKey: PUBLIC_KEY, limitRate: {throttle: 5000}});
+  send.disabled = false;
+  status.textContent = "";
+} else {
+  status.textContent = "Konfigurasi belum lengkap atau SDK gagal dimuat.";
+}
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (send.disabled || !configured || !window.emailjs) return;
+  send.disabled = true;
+  status.textContent = "Mengirim pesan...";
+  try {
+    await emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form);
+    status.textContent = "Permintaan email berhasil. Periksa inbox atau Spam untuk balasan.";
+    form.reset();
+  } catch (err) {
+    status.textContent = "Pengiriman gagal. Cek konfigurasi, kuota, dan Email History di EmailJS.";
+    console.error(err);
+  } finally {
+    send.disabled = false;
+  }
+});
+</script>
 </body>
 </html>
